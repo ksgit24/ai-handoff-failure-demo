@@ -33,7 +33,7 @@ The paid kit includes a Python script to repeat these checks with the same rules
 **Try the free case (a short read (human time not yet measured))** — you are already here.
 **[Get one launch email at $29 (not yet for sale · no charge · no obligation to buy)](https://docs.google.com/forms/d/e/1FAIpQLSds-dq-rf-9obbGy_Ktv3jp6mCW4RpXFt3j50UPo9wxA9rgtQ/viewform)**
 
-All projects and names are fictional. Claude Code / Codex are trademarks of their owners; no affiliation. AI-assisted, human-checked.
+All projects and names are fictional. Claude Code / Codex are trademarks of their owners; no affiliation. AI-assisted. The script was actually executed against the cases in the recorded tests; no independent human test has been done.
 
 ## 日本語
 
@@ -59,4 +59,4 @@ All projects and names are fictional. Claude Code / Codex are trademarks of thei
 
 **無料で1例を試す**　／　**[29ドルで発売時に購入案内を1回受け取る（未発売・請求なし・購入義務なし）](https://docs.google.com/forms/d/e/1FAIpQLSds-dq-rf-9obbGy_Ktv3jp6mCW4RpXFt3j50UPo9wxA9rgtQ/viewform)**
 
-すべて架空の案件です。AI補助制作・人が実行確認。他社とは無関係です。
+すべて架空の案件です。AI補助制作。スクリプトは記録されたテストで実際に実行していますが、独立した人間の試験はまだです。他社とは無関係です。
